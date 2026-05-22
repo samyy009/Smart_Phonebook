@@ -10,7 +10,7 @@ import {
 import loginHero from './assets/login_hero.png'
 import './App.css'
 
-const API_URL = import.meta.env.VITE_API_URL
+const API_URL = import.meta.env.VITE_API_URL || 'https://smart-phonebook.onrender.com/api'
 const emptyForm = { name: '', phone: '', email: '', company: '', address: '', tags: '', favorite: false, birthday: '' }
 
 const inputClass = 'w-full rounded-lg border border-stone-200 bg-white/70 px-3.5 py-2.5 text-base text-stone-900 placeholder-stone-400 outline-none transition focus:border-emerald-600 focus:bg-white focus:ring-2 focus:ring-emerald-600/10 dark:border-stone-700 dark:bg-[#1a2725] dark:text-stone-50 dark:placeholder-stone-500 dark:focus:border-emerald-400 dark:focus:bg-[#1e2f2c]'
